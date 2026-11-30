@@ -2,6 +2,7 @@ import doctor from "../assets/images/doctor.png";
 import movie from "../assets/images/movie.png";
 import weather from "../assets/images/weather.png";
 import finance from "../assets/images/finance.jpeg";
+import github from "../assets/images/github.png"
 import note from "../assets/images/note.jpeg"
 import todo from "../assets/images/todo.png"
 
@@ -64,6 +65,18 @@ const projects = [
   },
   {
   number: "05",
+  title: "GitHub User Search",
+  category: "GitHub API Application",
+  description:
+    "A GitHub user search application that allows users to search GitHub profiles, explore user information, and view profile details with a responsive and modern interface.",
+  technologies: ["React", "GitHub API", "Tailwind CSS"],
+  image: github,
+  live: "https://github-user-search-zeta-three.vercel.app/",
+  github: "https://github.com/yahyadeveloper261/github-user-search",
+  accent: "from-gray-700 to-gray-950",
+},
+  {
+  number: "06",
   title: "Note Taking App",
   category: "Frontend Application",
   description:
@@ -75,7 +88,7 @@ const projects = [
   accent: "from-purple-500 to-pink-400",
 },
 {
-  number: "06",
+  number: "07",
   title: "Todo App",
   category: "Frontend Application",
   description:
