@@ -1,7 +1,7 @@
 import doctor from "../assets/images/doctor.png";
 import movie from "../assets/images/movie.png";
 import weather from "../assets/images/weather.png";
-import finance from "../assets/images/finance"
+import finance from "../assets/images/finance.jpeg";
 import note from "../assets/images/note.jpeg"
 import todo from "../assets/images/todo.png"
 
