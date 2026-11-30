@@ -1,22 +1,30 @@
 import doctor from "../assets/images/doctor.png";
 import movie from "../assets/images/movie.png";
 import weather from "../assets/images/weather.png";
-import github from "../assets/images/github.png";
+import finance from "../assets/images/finance"
 import note from "../assets/images/note.jpeg"
 import todo from "../assets/images/todo.png"
 
 const projects = [
 {
   number: "01",
-  title: "GitHub User Search",
-  category: "GitHub API Application",
+  title: "Personal Finance Tracker",
+  category: "MERN Stack Application",
   description:
-    "A GitHub user search application that allows users to search GitHub profiles, explore user information, and view profile details with a responsive and modern interface.",
-  technologies: ["React", "GitHub API", "Tailwind CSS"],
-  image: github,
-  live: "https://github-user-search-zeta-three.vercel.app/",
-  github: "https://github.com/yahyadeveloper261/github-user-search",
-  accent: "from-gray-700 to-gray-950",
+    "A full-stack personal finance management application that allows users to manage income, expenses, budgets, and transactions. Includes JWT authentication, financial dashboards, charts, notifications, and profile management.",
+  technologies: [
+    "React",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "Tailwind CSS",
+    "JWT",
+    "Recharts"
+  ],
+  image: finance,
+  live: "https://personal-finance-tracker-eta-sable.vercel.app/",
+  github: "https://github.com/yahyadeveloper261/personal-finance-tracker.git",
+  accent: "from-green-700 to-emerald-950",
 },
   {
     number: "02",
